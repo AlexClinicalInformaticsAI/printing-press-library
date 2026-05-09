@@ -170,6 +170,15 @@
       }
     },
     {
+      "name": "canvas",
+      "category": "productivity",
+      "api": "Canvas LMS",
+      "description": "Hand-built CLI for the Canvas LMS REST API — courses, users, enrollments, and accounts. Paired with moodle-pp-cli for cross-LMS course creation in seconds.",
+      "path": "library/productivity/canvas",
+      "printer": "alex-clinical-informatics-ai",
+      "printer_name": "Alex Clinical Informatics AI"
+    },
+    {
       "name": "clarity",
       "category": "marketing",
       "api": "PP Clarity",
@@ -722,6 +731,15 @@
         "mcp_ready": "full",
         "spec_format": "openapi3"
       }
+    },
+    {
+      "name": "moodle",
+      "category": "productivity",
+      "api": "Moodle LMS",
+      "description": "Hand-built CLI for Moodle's web service API — courses, users, enrollments, and a generic wsfunction escape hatch. Paired with canvas-pp-cli for cross-LMS course creation in seconds.",
+      "path": "library/productivity/moodle",
+      "printer": "alex-clinical-informatics-ai",
+      "printer_name": "Alex Clinical Informatics AI"
     },
     {
       "name": "movie-goat",
